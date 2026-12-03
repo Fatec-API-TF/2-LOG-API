@@ -29,8 +29,11 @@
 
 ## 🗃️ Evidências:
 
+<img width="1500" height="838" alt="image" src="https://github.com/user-attachments/assets/c54f16cf-7f3a-4d33-a224-6998920cfb7b" />
+
+
 <h2 align="center">
-  <a href="">Link para o dashboard - 🗃️</a>
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiYTJiOGFkMzQtNGRmOC00NmFhLWFhMDYtZjNkYjI4YWY5M2EzIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9">Link para o dashboard - 🗃️</a>
 </h2>
 
 ---
